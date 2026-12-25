@@ -1,0 +1,20 @@
+[
+  {
+    "type": "required_status_checks",
+    "parameters": {
+      "strict_required_status_checks_policy": true,
+      "required_status_checks": [
+        {"context": "build", "integration_id": 15368},
+        {"context": "test"},
+        {"context": "docs-build"},
+        {"context": "nightly"},
+        {"context": "lint"},
+        {"context": "security"}
+      ]
+    }
+  },
+  {
+    "type": "merge_queue",
+    "parameters": {"merge_method": "SQUASH"}
+  }
+]

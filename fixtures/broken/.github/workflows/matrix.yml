@@ -1,0 +1,12 @@
+name: Matrix
+on:
+  pull_request:
+  merge_group:
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    steps:
+      - run: make test

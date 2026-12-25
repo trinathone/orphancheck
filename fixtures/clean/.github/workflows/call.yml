@@ -1,0 +1,7 @@
+name: Call
+on:
+  pull_request:
+  merge_group:
+jobs:
+  call:
+    uses: ./.github/workflows/reusable.yml

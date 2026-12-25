@@ -1,0 +1,11 @@
+name: Docs
+on:
+  pull_request:
+    paths:
+      - "docs/**"
+  merge_group:
+jobs:
+  docs-build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: make docs

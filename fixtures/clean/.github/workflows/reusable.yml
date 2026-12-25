@@ -1,0 +1,8 @@
+name: Reusable
+on:
+  workflow_call:
+jobs:
+  called:
+    runs-on: ubuntu-latest
+    steps:
+      - run: make shared

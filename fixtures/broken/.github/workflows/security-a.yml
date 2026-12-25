@@ -1,0 +1,10 @@
+name: Security A
+on:
+  pull_request:
+  merge_group:
+jobs:
+  scan:
+    name: security
+    runs-on: ubuntu-latest
+    steps:
+      - run: make scan-a

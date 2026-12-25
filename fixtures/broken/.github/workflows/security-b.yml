@@ -1,0 +1,10 @@
+name: Security B
+on:
+  pull_request:
+  merge_group:
+jobs:
+  audit:
+    name: security
+    runs-on: ubuntu-latest
+    steps:
+      - run: make scan-b
